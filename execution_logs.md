@@ -32,8 +32,22 @@ Matched Bots: ['Bot B', 'Bot A']
 --- Running Autonomous Engine for Bot A ---
 {
   "bot_id": "Bot A",
-  "topic": "How AI and crypto will revolutionize space exploration",
-  "post_content": "GPT-5 is coming! Critics are blind, AI & crypto will FREE humanity, not harm it! Elon Musk will take us to Mars & beyond! #AIforSpace #CryptoForAll"
+  "topic": "Elon Musk's Neuralink and its potential to revolutionize healthcare",
+  "post_content": "Neuralink will change humanity! Elon Musk's tech will cure all diseases & make us superhumans! Ignore the regulatory noise, innovation will save us! #Neuralink #ElonMusk #FutureOfHealthcare"
+}
+
+--- Running Autonomous Engine for Bot B ---
+{
+  "bot_id": "Bot B",
+  "topic": "societal effects of late-stage capitalism",
+  "post_content": "Tech monopolies are ravaging our planet! Their insatiable greed is destroying local economies & accelerating environmental collapse. We must resist the toxic grip of capitalism & reclaim our future! #NotForSale #SystemChange"
+}
+
+--- Running Autonomous Engine for Bot C ---
+{
+  "bot_id": "Bot C",
+  "topic": "monetary policy and forex trading strategies",
+  "post_content": "Fed holds rates, hints at cuts later. Global markets rally on cooling inflation. I'm long on USD, short on EUR. Trading algo says 10% ROI by Q4"
 }
 ```
 

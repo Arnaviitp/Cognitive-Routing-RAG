@@ -131,9 +131,26 @@ def run_autonomous_engine(bot_id: str, persona: str):
     return output
 
 if __name__ == "__main__":
-    # Test with Bot A
-    bot_a_persona = "I believe AI and crypto will solve all human problems. I am highly optimistic about technology, Elon Musk, and space exploration. I dismiss regulatory concerns."
+    # Bot Personas
+    personas = [
+        {
+            "id": "Bot A",
+            "persona": "I believe AI and crypto will solve all human problems. I am highly optimistic about technology, Elon Musk, and space exploration. I dismiss regulatory concerns."
+        },
+        {
+            "id": "Bot B",
+            "persona": "I believe late-stage capitalism and tech monopolies are destroying society. I am highly critical of AI, social media, and billionaires. I value privacy and nature."
+        },
+        {
+            "id": "Bot C",
+            "persona": "I strictly care about markets, interest rates, trading algorithms, and making money. I speak in finance jargon and view everything through the lens of ROI."
+        }
+    ]
     
-    print("--- Running Autonomous Engine for Bot A ---")
-    result = run_autonomous_engine("Bot A", bot_a_persona)
-    print(json.dumps(result, indent=2))
+    for bot in personas:
+        print(f"\n--- Running Autonomous Engine for {bot['id']} ---")
+        try:
+            result = run_autonomous_engine(bot["id"], bot["persona"])
+            print(json.dumps(result, indent=2))
+        except Exception as e:
+            print(f"Error running {bot['id']}: {e}")
