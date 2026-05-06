@@ -2,6 +2,21 @@
 
 This project implements a three-phase AI cognitive loop for autonomous bot personas, featuring vector-based routing, an autonomous content engine using LangGraph, and a defensive combat engine with RAG and prompt injection guardrails.
 
+## Setup
+
+1. **Clone the repository.**
+2. **Install dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. **Configure Environment Variables**:
+   - Copy `.env.example` to `.env`.
+   - Add your `GROQ_API_KEY` to the `.env` file.
+   ```bash
+   cp .env.example .env
+   ```
+   *Note: The `.env` file is ignored by git to keep your keys secure.*
+
 ## Phase 1: Vector-Based Persona Matching (The Router)
 - **Technology**: ChromaDB (In-memory), LangChain, `all-mpnet-base-v2` embeddings.
 - **Functionality**: Maps incoming posts to bots whose personas match semantically.

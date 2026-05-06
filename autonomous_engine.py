@@ -1,5 +1,6 @@
 import os
 import json
+from dotenv import load_dotenv
 from typing import TypedDict, Annotated, List, Dict
 from langchain_core.tools import tool
 from langchain_groq import ChatGroq
@@ -45,8 +46,7 @@ class FinalPost(BaseModel):
 
 # Initialize LLM
 def get_llm():
-    # Use the provided Groq API key
-    os.environ["GROQ_API_KEY"] = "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"
+    load_dotenv()
     return ChatGroq(model="llama-3.3-70b-versatile", temperature=0.7)
 
 # Node 1: Decide Search

@@ -1,10 +1,11 @@
 import os
+from dotenv import load_dotenv
 from langchain_groq import ChatGroq
 from langchain_core.prompts import ChatPromptTemplate, SystemMessagePromptTemplate, HumanMessagePromptTemplate
 
 # Initialize LLM with the provided Groq key
 def get_llm():
-    os.environ["GROQ_API_KEY"] = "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"
+    load_dotenv()
     return ChatGroq(model="llama-3.3-70b-versatile", temperature=0.7)
 
 def generate_defense_reply(bot_persona: str, parent_post: str, comment_history: list, human_reply: str):
